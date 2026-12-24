@@ -7,9 +7,9 @@ Global numerical settings, thresholds, and type definitions used across solvers.
 from typing import Optional, Callable, List, Tuple
 import numpy as np
 
-__version__ = "1.0.0"
-AUTHOR = "Omar Ahmed Mohammed Al-Zuabidi"
-COPYRIGHT = "(c) 2026 Omar Ahmed Mohammed Al-Zuabidi"
+__version__ = "1.1.0"
+AUTHOR = "Omar A.M Al-Zuabidi"
+COPYRIGHT = "(c) 2026 Omar A.M Al-Zuabidi"
 LICENSE = "MIT License"
 
 # --------------------------------------------------------------------------
